@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,stock_qty,supplier
+P001,Laptop Pro 15,Electronics,1299.99,220,FurniturePlus
+P002,Wireless Mouse,Electronics,29.99,409,SupplyCo
+P003,USB-C Hub,Electronics,49.99,73,FurniturePlus
+P004,Office Chair,Furniture,349.99,305,TechCorp
+P005,Standing Desk,Furniture,599.99,30,FurniturePlus
+P006,Notebook Set,Stationery,12.99,182,TechCorp
+P007,Pen Pack,Stationery,8.99,392,SupplyCo
+P008,Monitor 27in,Electronics,399.99,492,SupplyCo
+P009,Keyboard Mech,Electronics,129.99,397,OfficeWorld
+P010,Desk Lamp,Furniture,44.99,72,SupplyCo

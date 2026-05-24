@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+env/
+.env
+.DS_Store
+*.egg-info/
+
+# Spark temp files
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Keep data folder structure but ignore large parquet files
+data/bronze/
+data/silver/
+data/gold/
+# Keep landing zone sample data
+!data/landing/

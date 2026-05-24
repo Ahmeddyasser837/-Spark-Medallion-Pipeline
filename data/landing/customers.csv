@@ -1,0 +1,11 @@
+customer_id,full_name,city,country_code,age,signup_date,tier
+C001,Ahmed Hassan,Cairo,EG,28,2023-08-31,platinum
+C002,Sara Ali,Alexandria,EG,32,2021-11-18,gold
+C003,Mohamed Karim,Giza,EG,25,2022-06-07,gold
+C004,Nour Ibrahim,Cairo,EG,35,2022-11-28,gold
+C005,Youssef Mostafa,Luxor,EG,29,2021-08-26,gold
+C006,Layla Omar,Aswan,EG,41,2021-11-11,silver
+C007,Khaled Nasser,Cairo,EG,22,2021-05-10,silver
+C008,Rana Samir,Alexandria,EG,38,2022-06-29,gold
+C009,Tarek Fathy,Mansoura,EG,27,2021-08-19,gold
+C010,Dina Wael,Cairo,EG,33,2022-07-08,platinum
